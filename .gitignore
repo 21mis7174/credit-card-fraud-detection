@@ -1,103 +1,40 @@
-# Byte-compiled / optimized / DLL files
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-
-# C extensions
 *.so
 
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# PyInstaller
-*.manifest
-*.spec
-
-# Unit test / coverage reports
-htmlcov/
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-.hypothesis/
-.pytest_cache/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# pyenv
-.python-version
-
-# Environments
-.env
-.venv
-env/
+# Virtual Environments
 venv/
+env/
+.venv/
 ENV/
-env.bak/
-venv.bak/
+
+# Jupyter
+.ipynb_checkpoints
 
 # IDE
 .vscode/
 .idea/
 *.swp
-*.swo
-*~
+
+# OS
 .DS_Store
+Thumbs.db
 
 # Data
 data/raw/
-data/processed/
-*.csv
-*.xlsx
-*.xls
 
-# Models (large files)
+# Large model files
 models/*.pkl
 models/*.joblib
-models/*.h5
 models/*.pt
-models/*.pth
-*.bin
 
-# Results (can be regenerated)
-results/
-output/
-outputs/
-reports/
-logs/
-
-# Temporary files
-*.tmp
-*.temp
-*.log
-
-# OS specific
-.DS_Store
-.AppleDouble
-.LSOverride
-Thumbs.db
-
-# Project specific
+# Credentials
+*.env
 credentials.json
 secrets.json
-config_local.json
 .kaggle/
+
+# Keep everything else:
+# - results/, notebooks/, README.md, requirements.txt
