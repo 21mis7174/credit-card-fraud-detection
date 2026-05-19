@@ -38,3 +38,5 @@ secrets.json
 
 # Keep everything else:
 # - results/, notebooks/, README.md, requirements.txt
+# Large numpy files
+*.npy
