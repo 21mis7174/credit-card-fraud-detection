@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-05-18 19:16:58.948830",
+  "phase": "Phase 2 - Preprocessing & Baseline",
+  "training_data": {
+    "file": "data/processed/X_train_normalized.npy",
+    "samples": 398040,
+    "features": 33,
+    "class_balance": "1:1 (SMOTE-balanced)"
+  },
+  "validation_data": {
+    "file": "data/processed/X_val_normalized.npy",
+    "samples": 42721,
+    "features": 33,
+    "class_balance": "577:1 (Original imbalance)"
+  },
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "model_file": "models/baseline/model_logistic_regression.pkl",
+      "validation_metrics": {
+        "accuracy": 0.991222115587182,
+        "precision": 0.14588235294117646,
+        "recall": 0.8378378378378378,
+        "f1_score": 0.24849699398797595,
+        "roc_auc": 0.9690382517955384,
+        "pr_auc": 0.6521593380879884
+      },
+      "cross_validation": {
+        "pr_auc_mean": 0.9987346689523461,
+        "pr_auc_std": 6.087378972155106e-05,
+        "roc_auc_mean": 0.9987795622628862,
+        "roc_auc_std": 4.9326987547422176e-05,
+        "recall_mean": 0.9728670485378353,
+        "recall_std": 0.0009175953355316068,
+        "n_splits": 5
+      },
+      "parameters": {
+        "max_iter": 1000,
+        "random_state": 42
+      }
+    },
+    {
+      "model_name": "Random Forest",
+      "model_file": "models/baseline/model_random_forest.pkl",
+      "validation_metrics": {
+        "accuracy": 0.9992977692469746,
+        "precision": 0.8235294117647058,
+        "recall": 0.7567567567567568,
+        "f1_score": 0.7887323943661971,
+        "roc_auc": 0.9725114532310818,
+        "pr_auc": 0.8165217392621114
+      },
+      "cross_validation": {
+        "pr_auc_mean": 0.9999938318685162,
+        "pr_auc_std": 1.0671588993506438e-05,
+        "roc_auc_mean": 0.9999966782137509,
+        "roc_auc_std": 5.340920401401569e-06,
+        "recall_mean": 1.0,
+        "recall_std": 0.0,
+        "n_splits": 5
+      },
+      "parameters": {
+        "n_estimators": 100,
+        "class_weight": "balanced",
+        "random_state": 42
+      }
+    },
+    {
+      "model_name": "Gradient Boosting",
+      "model_file": "models/baseline/model_gradient_boosting.pkl",
+      "validation_metrics": {
+        "accuracy": 0.9937501462980736,
+        "precision": 0.19937694704049844,
+        "recall": 0.8648648648648649,
+        "f1_score": 0.3240506329113924,
+        "roc_auc": 0.9832526796029505,
+        "pr_auc": 0.6293738040400308
+      },
+      "cross_validation": {
+        "pr_auc_mean": 0.999429794142032,
+        "pr_auc_std": 0.000146625740480228,
+        "roc_auc_mean": 0.9995806458984973,
+        "roc_auc_std": 4.82884687200981e-05,
+        "recall_mean": 0.9899708572002813,
+        "recall_std": 0.0004987806043102435,
+        "n_splits": 5
+      },
+      "parameters": {
+        "n_estimators": 100,
+        "random_state": 42
+      }
+    },
+    {
+      "model_name": "Isolation Forest",
+      "model_file": "models/baseline/model_isolation_forest.pkl",
+      "validation_metrics": {
+        "accuracy": 0.9981742000421339,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "roc_auc": 0.8716715284938138,
+        "pr_auc": 0.019283762089638855
+      },
+      "cross_validation": {
+        "pr_auc_mean": 0.7960143849472139,
+        "pr_auc_std": 0.006976585060306409,
+        "roc_auc_mean": 0.7816196383937407,
+        "roc_auc_std": 0.009585366792771555,
+        "recall_mean": 0.0019646266706863634,
+        "recall_std": 0.00013519871417017095,
+        "n_splits": 5
+      },
+      "parameters": {
+        "contamination": 0.001,
+        "random_state": 42
+      }
+    }
+  ]
+}

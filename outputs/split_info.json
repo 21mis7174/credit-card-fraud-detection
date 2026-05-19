@@ -1,0 +1,54 @@
+{
+  "split_strategy": "Stratified 70/15/15",
+  "random_state": 42,
+  "training": {
+    "original_size": 199364,
+    "original_fraud_count": 344,
+    "original_fraud_rate": 0.17254870488152324,
+    "smote_size": 398040,
+    "smote_fraud_count": 199020,
+    "smote_fraud_rate": 50.0,
+    "features_shape": [
+      398040,
+      33
+    ]
+  },
+  "validation": {
+    "size": 42721,
+    "fraud_count": 74,
+    "fraud_rate": 0.17321691907960957,
+    "features_shape": [
+      42721,
+      33
+    ]
+  },
+  "test": {
+    "size": 42722,
+    "fraud_count": 74,
+    "fraud_rate": 0.1732128645662656,
+    "features_shape": [
+      42722,
+      33
+    ]
+  },
+  "resampling_strategy": "SMOTE",
+  "smote_parameters": {
+    "k_neighbors": 5,
+    "random_state": 42
+  },
+  "normalization_strategy": "StandardScaler",
+  "scaler_mean": [
+    94898.21151762606,
+    -0.0011367706559655155,
+    -0.0020242700794321847,
+    -0.0013334803184144202,
+    0.00031279330068644104
+  ],
+  "scaler_scale": [
+    47489.81206299202,
+    1.9657889454424413,
+    1.6580751164055112,
+    1.5198160940698122,
+    1.4167271718470305
+  ]
+}
